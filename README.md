@@ -1,5 +1,5 @@
 # UFPR-Data-Structure-II
-Projects &amp; Exercises developed on Data Structure II subject on UFPR using Go
+Projects &amp; Exercises developed on Data Structure II subject at UFPR using Go
 
 ## Cool Commands
 
